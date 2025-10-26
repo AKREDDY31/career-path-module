@@ -1,0 +1,313 @@
+{
+  "Machine Learning Engineer_2025-10-10T13:34:20.439105": {
+    "meta": {
+      "role": "Machine Learning Engineer",
+      "start_date": "2025-10-10",
+      "duration_months": 6,
+      "intensity": "Focused (\u224810\u201315 hrs/wk)"
+    },
+    "checks": {
+      "Python": false,
+      "ML deployment (Docker, REST APIs)": false,
+      "Probability & Statistics": false,
+      "Linear Algebra": false,
+      "Data preprocessing": false,
+      "Model evaluation": false,
+      "TensorFlow/PyTorch": false,
+      "Machine Learning algorithms": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "Distributed Training": false,
+      "NLP": false,
+      "Computer Vision": false,
+      "Machine Learning (supervised/unsupervised)": false
+    },
+    "created_at": "2025-10-10T13:34:20.439105"
+  },
+  "Machine Learning Engineer_2025-10-10T13:36:06.949315": {
+    "meta": {
+      "role": "Machine Learning Engineer",
+      "start_date": "2025-10-10",
+      "duration_months": 6,
+      "intensity": "Focused"
+    },
+    "checks": {
+      "Python": false,
+      "ML deployment (Docker, REST APIs)": false,
+      "Probability & Statistics": false,
+      "Linear Algebra": false,
+      "Data preprocessing": false,
+      "Model evaluation": false,
+      "TensorFlow/PyTorch": false,
+      "Machine Learning algorithms": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "Distributed Training": false,
+      "NLP": false,
+      "Computer Vision": false,
+      "Machine Learning (supervised/unsupervised)": false
+    },
+    "created_at": "2025-10-10T13:36:06.949315"
+  },
+  "Full Stack Web Developer_2025-10-10T13:39:11.922832": {
+    "meta": {
+      "role": "Full Stack Web Developer",
+      "start_date": "2025-10-10",
+      "duration_months": 6,
+      "intensity": "Focused",
+      "generated_at": "2025-10-10T13:39:11.922832"
+    },
+    "checks": {
+      "HTML/CSS/JavaScript": false,
+      "React": false,
+      "SQL/NoSQL": false,
+      "Node.js/Express": false,
+      "REST APIs": false,
+      "Docker": false,
+      "TypeScript": true,
+      "GraphQL": false,
+      "CI/CD": false
+    },
+    "created_at": "2025-10-10T13:39:11.922832"
+  },
+  "Machine Learning Engineer_2025-10-10 13:46:42.283063": {
+    "skills": {
+      "Statistics": false,
+      "Linear Algebra": false,
+      "Data Preprocessing": false,
+      "Model Evaluation": false,
+      "TensorFlow/PyTorch": false,
+      "Deployment": false,
+      "Machine Learning": false,
+      "Python": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "NLP": false,
+      "Computer Vision": false
+    }
+  },
+  "Machine Learning Engineer_2025-10-10 13:49:55.210102": {
+    "skills": {
+      "Linear Algebra": true,
+      "Data Preprocessing": true,
+      "Model Evaluation": false,
+      "TensorFlow/PyTorch": false,
+      "Deployment": false,
+      "Machine Learning": false,
+      "Python": true,
+      "Statistics": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "NLP": true,
+      "Computer Vision": false
+    }
+  },
+  "Machine Learning Engineer_2025-10-10 13:51:34.257873": {
+    "skills": {
+      "Linear Algebra": false,
+      "Data Preprocessing": false,
+      "Model Evaluation": false,
+      "TensorFlow/PyTorch": false,
+      "Deployment": false,
+      "Machine Learning": false,
+      "Python": false,
+      "Statistics": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "NLP": false,
+      "Computer Vision": false
+    }
+  },
+  "Machine Learning Engineer_2025-10-10 14:11:43.013223": {
+    "skills": {
+      "Linear Algebra": false,
+      "Data Preprocessing": false,
+      "Model Evaluation": false,
+      "TensorFlow/PyTorch": false,
+      "Deployment": false,
+      "Machine Learning": false,
+      "Python": false,
+      "Statistics": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "NLP": false,
+      "Computer Vision": false
+    }
+  },
+  "Cloud Engineer_2025-10-10 14:11:58.519165": {
+    "skills": {
+      "Docker": false,
+      "Kubernetes": false,
+      "Terraform": false,
+      "Cloud Fundamentals": false,
+      "Linux": false,
+      "Networking": false,
+      "Security": false,
+      "Serverless": false
+    }
+  },
+  "Full Stack Developer_2025-10-10 14:12:04.215600": {
+    "skills": {
+      "Database(SQL/NoSQL)": false,
+      "Node.js": true,
+      "REST APIs": false,
+      "HTML/CSS/JS": false,
+      "React": false,
+      "Docker": false,
+      "CI/CD": false,
+      "TypeScript": false
+    }
+  },
+  "Machine Learning Engineer_2025-10-10 14:22:11.162648": {
+    "skills": {
+      "Linear Algebra": false,
+      "Data Preprocessing": false,
+      "Model Evaluation": false,
+      "TensorFlow/PyTorch": false,
+      "Deployment": false,
+      "Machine Learning": false,
+      "Python": false,
+      "Statistics": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "NLP": false,
+      "Computer Vision": false
+    }
+  },
+  "Full Stack Developer_2025-10-10 14:22:22.981816": {
+    "skills": {
+      "Database(SQL/NoSQL)": false,
+      "Node.js": true,
+      "REST APIs": true,
+      "HTML/CSS/JS": true,
+      "React": false,
+      "Docker": false,
+      "CI/CD": false,
+      "TypeScript": false
+    }
+  },
+  "Machine Learning Engineer_2025-10-10 14:24:36.210317": {
+    "skills": {
+      "Linear Algebra": false,
+      "Data Preprocessing": true,
+      "Model Evaluation": true,
+      "TensorFlow/PyTorch": true,
+      "Deployment": false,
+      "Machine Learning": false,
+      "Python": false,
+      "Statistics": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "NLP": false,
+      "Computer Vision": false
+    }
+  },
+  "Machine Learning Engineer_2025-10-10 14:28:38.719007": {
+    "skills": {
+      "Linear Algebra": false,
+      "Data Preprocessing": true,
+      "Model Evaluation": true,
+      "TensorFlow/PyTorch": true,
+      "Deployment": false,
+      "Machine Learning": false,
+      "Python": false,
+      "Statistics": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "NLP": false,
+      "Computer Vision": false
+    }
+  },
+  "Machine Learning Engineer_2025-10-10 14:51:36.812236": {
+    "skills": {
+      "Linear Algebra": false,
+      "Data Preprocessing": false,
+      "Model Evaluation": false,
+      "TensorFlow/PyTorch": false,
+      "Deployment": false,
+      "Machine Learning": false,
+      "Python": false,
+      "Statistics": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "NLP": false,
+      "Computer Vision": false
+    }
+  },
+  "Machine Learning Engineer_2025-10-10 14:54:28.279554": {
+    "skills": {
+      "Linear Algebra": true,
+      "Data Preprocessing": true,
+      "Model Evaluation": true,
+      "TensorFlow/PyTorch": false,
+      "Deployment": false,
+      "Machine Learning": false,
+      "Python": false,
+      "Statistics": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "NLP": false,
+      "Computer Vision": false
+    }
+  },
+  "Cybersecurity Analyst_2025-10-10 14:56:49.953177": {
+    "skills": {
+      "Vulnerability Assessment": false,
+      "Secure Coding": false,
+      "PenTesting": false,
+      "Networking": false,
+      "Linux": false,
+      "SIEM": false,
+      "Threat Intelligence": false,
+      "Forensics": false
+    }
+  },
+  "Machine Learning Engineer_2025-10-10 14:58:03.386557": {
+    "skills": {
+      "Linear Algebra": false,
+      "Data Preprocessing": false,
+      "Model Evaluation": false,
+      "TensorFlow/PyTorch": false,
+      "Deployment": false,
+      "Machine Learning": false,
+      "Python": false,
+      "Statistics": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "NLP": false,
+      "Computer Vision": false
+    }
+  },
+  "Machine Learning Engineer_2025-10-10 14:59:06.758952": {
+    "skills": {
+      "Linear Algebra": false,
+      "Data Preprocessing": false,
+      "Model Evaluation": false,
+      "TensorFlow/PyTorch": false,
+      "Deployment": false,
+      "Machine Learning": false,
+      "Python": false,
+      "Statistics": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "NLP": false,
+      "Computer Vision": false
+    }
+  },
+  "Machine Learning Engineer_2025-10-10 15:01:37.354370": {
+    "skills": {
+      "Linear Algebra": false,
+      "Data Preprocessing": false,
+      "Model Evaluation": false,
+      "TensorFlow/PyTorch": false,
+      "Deployment": false,
+      "Machine Learning": false,
+      "Python": false,
+      "Statistics": false,
+      "MLOps": false,
+      "Feature Store": false,
+      "NLP": false,
+      "Computer Vision": false
+    }
+  }
+}
